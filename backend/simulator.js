@@ -21,7 +21,7 @@ function simulateData(){
     }
 
     return {
-        location:"City Center",
+        location:"Global Base Network",
         pedestrians:pedestrians
     }
 }
